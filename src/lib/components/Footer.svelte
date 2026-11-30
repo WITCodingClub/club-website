@@ -16,7 +16,9 @@
 		<div class="flex items-center gap-9">
 			<!-- <img src={logo} alt="" width="64" height="64" class="hidden size-[var(--logo-size)] md:block" /> -->
 			<div>
-				<p class="m-0 hidden md:block">Contact</p>
+				<!-- Deprecated email link -->
+
+				<!-- <p class="m-0 hidden md:block">Contact</p>
 				<a class="footer__link inline-flex items-center gap-2" href="mailto:{email}">
 					<svg
 						viewBox="0 0 24 24"
@@ -33,15 +35,17 @@
 						<path d="M3 7l9 6 9-6" />
 					</svg>
 					{email}
-				</a>
+				</a> -->
+
 			</div>
 		</div>
 
+		<!-- Social links (only the first one is used rn) -->
 		{#if socials.length > 0}
 			<div class="flex items-center md:flex-col md:gap-2">
-				<p class="m-0 hidden md:block">Follow us</p>
+				<!-- <p class="m-0 hidden md:block">Follow us</p> -->
 				<ul class="flex gap-2">
-					{#each socials as social (social.href)}
+					{#each [socials[0]] as social (social.href)}
 						<li>
 							<a
 								class="footer__icon"
@@ -50,19 +54,15 @@
 								rel="me noopener noreferrer"
 								aria-label={social.label}
 							>
-								{#if social.icon === 'instagram'}
-									<svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true">
-										<rect x="2" y="2" width="20" height="20" rx="5.5" fill="none" stroke="currentColor" stroke-width="2" />
-										<circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="2" />
-										<circle cx="17.5" cy="6.5" r="1.25" fill="currentColor" />
-									</svg>
-								{/if}
+								<img src={'src\\lib\\assets\\' + social.icon + '.png'} alt={social.label + ' logo'} width='28px' height='28px'>
+
 							</a>
 						</li>
 					{/each}
 				</ul>
 			</div>
 		{/if}
+
 	</div>
 </footer>
 
@@ -72,6 +72,8 @@
 		color: var(--text-ink);
 	}
 
+	/* Deprecated selectors for email */
+	/*
 	.footer__link {
 		color: inherit;
 		text-decoration: none;
@@ -82,6 +84,7 @@
 	.footer__link:hover {
 		text-decoration: underline;
 	}
+	*/
 
 	.footer__icon {
 		display: grid;
