@@ -14,7 +14,7 @@
 	<div class='grid'>
 		{#each socialLinks as social}
 			<a class='contactOption' href={social.href} target="_blank" rel="me noopener noreferrer" aria-label={social.label}>
-				<img src={'src\\lib\\assets\\' + social.icon + '.png'} alt={social.label + ' logo'}>
+				<img src={social.icon} alt={social.label + ' logo'}>
 				<div>
 					<p class='coHead'>{social.label}</p>
 					<p class='coBody'>{social.description}</p>

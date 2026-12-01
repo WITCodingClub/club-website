@@ -54,7 +54,7 @@
 								rel="me noopener noreferrer"
 								aria-label={social.label}
 							>
-								<img src={'src\\lib\\assets\\' + social.icon + '.png'} alt={social.label + ' logo'} width='28px' height='28px'>
+								<img src={social.icon} alt={social.label + ' logo'} width='28px' height='28px'>
 
 							</a>
 						</li>
