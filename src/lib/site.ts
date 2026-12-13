@@ -1,5 +1,5 @@
 /**
- * Site-wide links and settings used by the shared Nav and Footer.
+ * Site-wide links and settings used by the shared Nav, Footer and Meta.
  * Change these values here, not in the components.
  */
 
@@ -22,6 +22,26 @@ export const navLinks: NavLink[] = [
 	{ label: 'Events', href: '/events' },
 	{ label: 'Contact', href: '/contact' }
 ];
+
+export const siteName = 'WIT Coding Club';
+
+/** Production origin, used for absolute URLs in meta tags. No trailing slash. */
+export const siteUrl = 'https://witcc.dev';
+
+/** Default meta description, used by the home page and any page without its own. */
+export const siteDescription =
+	'Our purpose is to bring together a community of students who are interested and motivated in practicing their programming abilities. We\'re open to all students across the COF.';
+
+/**
+ * Link preview image, served from static/. Keep width and height in step with the file.
+ * A wide image (1200 x 630) gets the large Twitter card; a square one gets the small card.
+ */
+export const siteImage = {
+	path: '/assets/og-image.png',
+	width: 500,
+	height: 500,
+	alt: 'WIT Coding Club logo'
+};
 
 export const contactEmail = 'rso_witcc@wit.edu';
 
