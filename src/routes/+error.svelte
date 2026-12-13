@@ -8,6 +8,7 @@
 
 	import { resolve } from '$app/paths';
 	import { page } from '$app/state';
+	import { Meta } from '$lib';
 	import logo from '$lib/assets/witcc_logo.png';
 	import { contactEmail } from '$lib/site';
 
@@ -71,10 +72,7 @@
 </script>
 
 
-<!-- Title -->
-<svelte:head>
-	<title>{copy.title} | WIT Coding Club</title>
-</svelte:head>
+<Meta title={copy.title} description={copy.lede} />
 
 
 <!-- HTML content -->

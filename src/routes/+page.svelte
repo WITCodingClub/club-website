@@ -5,9 +5,12 @@
 	/*
 		Import the shared Section component used to structure the homepage content
 	*/
-	import { Section } from '$lib';
+	import { Meta, Section } from '$lib';
 
 </script>
+
+
+<Meta />
 
 
 <!-- HTML -->
