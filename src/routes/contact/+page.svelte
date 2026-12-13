@@ -1,12 +1,18 @@
-<!-- Homepage -->
+<!-- Contact page -->
 
 <script lang="ts">
 
-	/* Import the shared Section component used to structure the homepage content */
-	import { Section } from '$lib';
+	/* Import the shared Section component used to structure the page content */
+	import { Meta, Section } from '$lib';
     import { socialLinks } from '$lib/site';
 
 </script>
+
+
+<Meta
+	title="Contact"
+	description="Reach the WIT Coding Club on Discord, CampusGroups, GitHub, and Instagram."
+/>
 
 
 <!-- HTML -->
