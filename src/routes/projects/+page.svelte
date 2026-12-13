@@ -1,7 +1,12 @@
 <script lang="ts">
     import projects from './data/projects.json'
-    import { Section } from '$lib';
+    import { Meta, Section } from '$lib';
 </script>
+
+<Meta
+    title="Projects"
+    description="Current and completed projects from the WIT Coding Club."
+/>
 
 {#each projects as project}
     <h1>{project.title}</h1>
